@@ -182,8 +182,9 @@ Dentro del `projects` del año correspondiente:
 - `studentIds` puede tener más de un id (proyectos grupales).
 - `categories` es una lista con una o más de: `Amplificadores realimentados`, `Amplificadores operacionales`, `Amplificadores de potencia`, `Osciladores`, `Filtros activos`, `Fuentes de alimentación`, `Circuitos integrados analógicos`, `Audio`, `Instrumentación`, `Otros`. La lista vive en [`src/types/portfolio.ts`](src/types/portfolio.ts) y el color de cada una en [`src/utils/categoryColors.ts`](src/utils/categoryColors.ts).
 - `repository`, `demo` e `image` son opcionales: si no existen (o son `null`), la interfaz simplemente no muestra ese botón/imagen — no hace falta dejarlos vacíos.
+- `image` puede ser una URL completa o una ruta dentro de `public/` (por ejemplo `images/proyectos/mi-proyecto.jpg`, sin `/` inicial).
 - `featured: true` hace que el proyecto aparezca en la sección "Proyectos destacados" de la home.
 
 ## Datos actuales
 
-`src/data/2026.json` es la primera cohorte (todavía vacía). Los años siguientes se agregan de la misma forma (ver "Agregar una nueva cohorte" más arriba).
+`src/data/2026.json` es la primera cohorte. Los años siguientes se agregan de la misma forma (ver "Agregar una nueva cohorte" más arriba).

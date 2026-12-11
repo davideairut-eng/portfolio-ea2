@@ -1,5 +1,47 @@
 {
   "year": 2026,
-  "students": [],
-  "projects": []
+  "students": [
+    {
+      "id": "emiliano-coria",
+      "name": "Emiliano Coria",
+      "projectIds": [
+        "afinador-automatico-guitarra"
+      ]
+    },
+    {
+      "id": "alvaro-imaz",
+      "name": "Alvaro Imaz",
+      "github": "https://github.com/AlvaroCs2020",
+      "projectIds": [
+        "afinador-automatico-guitarra"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "afinador-automatico-guitarra",
+      "name": "Afinador automático de guitarra",
+      "description": "Afina una guitarra criolla en afinación estándar con control a lazo cerrado. La señal de un micrófono electret se acondiciona con operacionales MCP6022 y un filtro pasa bajos Butterworth Sallen-Key de 4.º orden (fc = 1 kHz); una Blue Pill (STM32F103) detecta la frecuencia por autocorrelación y un servomotor gira la clavija hasta dejar la cuerda afinada.",
+      "studentIds": [
+        "emiliano-coria",
+        "alvaro-imaz"
+      ],
+      "categories": [
+        "Filtros activos",
+        "Amplificadores operacionales",
+        "Audio"
+      ],
+      "technologies": [
+        "STM32",
+        "MCP6022",
+        "KiCad",
+        "PlatformIO",
+        "C++",
+        "Servomotor MG996R"
+      ],
+      "repository": "https://github.com/AlvaroCs2020/AutomaticGuitarTunerHw",
+      "image": "images/proyectos/afinador-automatico-guitarra.jpg",
+      "featured": true
+    }
+  ]
 }

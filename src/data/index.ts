@@ -21,6 +21,12 @@ const yearModules = import.meta.glob<{ default: AcademicYearData }>(
 /** An academic year once every project has had its `year` stamped on. */
 type NormalizedYear = Omit<AcademicYearData, 'projects'> & { projects: Project[] };
 
+/** Paths relative to `public/` need the deploy base; full URLs are left as is. */
+function resolveImage(image: string | undefined): string | undefined {
+  if (!image) return undefined;
+  return /^https?:\/\//.test(image) ? image : `${import.meta.env.BASE_URL}${image}`;
+}
+
 /** Stamps the cohort's year onto a project and fills in optional defaults. */
 function normalizeProject(raw: ProjectInput, year: number): Project {
   return {
@@ -28,7 +34,7 @@ function normalizeProject(raw: ProjectInput, year: number): Project {
     year,
     repository: raw.repository ?? undefined,
     demo: raw.demo ?? undefined,
-    image: raw.image ?? undefined,
+    image: resolveImage(raw.image),
     featured: raw.featured ?? false,
   };
 }
